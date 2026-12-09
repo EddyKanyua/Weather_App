@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Weather_App</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <main class="card">
+            <button id="themeToggle" aria-label="Toggle light/dark mode">🌙</button>
+            <h1>Weather_App</h1>
+
+            <form id="searchForm">
+                <input id="cityInput" type="text" placeholder="Search a city..." autocomplete="off" required/>
+                <button type="submit">Search</button>
+            </form>
+
+            <p id="status"></p>
+
+            <section id="weather" class="hidden">
+                <p id="place"></p>
+                <div id="icon"></div>
+                <div id="temp"></div>
+                <p id="condition"></p>
+                <p id="hilo"></p>
+
+                <h3>Next hours</h3>
+                <div id="hourly" class="row"></div>
+
+                <div class="details">
+                    <div><span>Humidity</span><b id="humidity"></b></div>
+                    <div><span>Wind</span><b id="wind"></b></div>
+                    <div><span>Feels Like</span><b id="feels"></b></div>
+                </div>
+
+                <h3>Next days</h3>
+                <div id="daily"></div>
+
+            </section>
+        </main>
+
+        <script src="script.js"></script>
+    </body>
+</html>
